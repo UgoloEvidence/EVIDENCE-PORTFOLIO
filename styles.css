@@ -14,3 +14,25 @@
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.contact-method{display:flex;align-items:center;gap:14px;margin-top:20px}.contact-method>span{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#321b0d;color:#ff9a28;font-size:19px}.contact-method small,.contact-method a,.contact-method b{display:block}.contact-method small{font-size:8px;letter-spacing:1.5px;color:#a99b8e;margin-bottom:4px}.contact-method a,.contact-method b{font-size:12px;color:#f2e9e1;overflow-wrap:anywhere}.contact-form{padding:28px;border:1px solid #75451f;border-radius:19px;background:linear-gradient(145deg,#1a110b,#0b0908);display:flex;flex-direction:column}.contact-form h3{font:700 24px "Space Grotesk";margin:0 0 20px}.contact-form label{font-size:10px;color:#d7ccc2;margin:13px 0 7px}.contact-form input,.contact-form textarea{width:100%;padding:13px 14px;border:1px solid #4e3826;border-radius:10px;background:#090807;color:#fff;font:12px "DM Sans";outline:none}.contact-form input:focus,.contact-form textarea:focus{border-color:#ff8a1c}.contact-form textarea{resize:vertical}.contact-form button{align-self:flex-start;margin-top:18px;cursor:pointer}.form-note{font-size:9px;line-height:1.6;color:#9f948a;margin-top:12px}
 @media(max-width:950px){.nav-links a{padding:9px 7px;font-size:10px}.skill-detail-grid{grid-template-columns:repeat(2,1fr)}.footer-main{grid-template-columns:1.2fr 1fr 1fr}.info-grid.three{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.nav-links{display:none}.nav-links.open{display:flex}.page-hero{min-height:300px;margin-top:18px;padding:35px 23px;background-position:center}.page-hero h1{font-size:46px}.page-hero-content>p:not(.eyebrow){font-size:13px}.inner-section{padding-top:44px}.split-feature,.contact-layout{grid-template-columns:1fr;gap:25px}.split-feature.reverse .feature-photo{order:0}.feature-photo{min-height:230px}.info-grid.three,.skill-detail-grid,.roadmap-grid{grid-template-columns:1fr}.wide-callout{margin-top:35px;margin-bottom:40px;padding:24px;align-items:flex-start;flex-direction:column}.timeline{margin-left:6px}.contact-form{padding:21px}}
+
+/* Project thumbnails and learning platforms */
+.project-photo{height:175px;display:block;background:#17100b;position:relative}
+.project-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.project-card:hover .project-photo img{transform:scale(1.055)}
+.photo-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,7,6,.8),rgba(8,7,6,.03) 75%)}
+.project-photo-label{position:absolute;left:14px;bottom:13px;font-size:9px;letter-spacing:1.4px;font-weight:800;color:#fff;text-shadow:0 2px 9px #000}
+.project-grid-featured{grid-template-columns:repeat(4,minmax(0,1fr))}
+.project-grid-all{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-grid-all .project-photo{height:190px}
+.project-actions{margin-top:10px}
+.learning-platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.learning-platform{padding:26px;border:1px solid #624326;border-radius:18px;background:linear-gradient(145deg,#19110b,#0b0908);transition:.25s}
+.learning-platform:hover{border-color:#ff8a1c;transform:translateY(-4px)}
+.platform-logo{height:58px;width:58px;border-radius:16px;display:grid;place-items:center;font:700 24px "Space Grotesk";margin-bottom:20px}
+.udemy-logo{background:#4b176c;color:#fff}.w3-logo{background:#0b5d41;color:#fff}.techies-logo{background:#9c4c14;color:#fff}
+.platform-type{font-size:8px;letter-spacing:1.6px;color:#ff9a28;font-weight:800}
+.learning-platform h3{font:700 22px "Space Grotesk";margin:8px 0}
+.learning-platform p{font-size:12px;line-height:1.8;color:#bdb2a8;min-height:108px}
+.learning-platform .text-link{display:inline-block;margin-top:8px}
+@media(max-width:950px){.project-grid-featured{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid-all{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-platform-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.project-grid-featured,.project-grid-all,.learning-platform-grid{grid-template-columns:1fr}.project-photo,.project-grid-all .project-photo{height:205px}.learning-platform p{min-height:0}}
