@@ -1,32 +1,33 @@
-# Ugolo Evidence — Portfolio Website
+UGOLO EVIDENCE — PORTFOLIO WEBSITE
 
-A plain HTML, CSS and JavaScript portfolio. No build tools or dependencies are required.
+WHAT'S INCLUDED
+- index.html: Home page
+- projects.html: Separate projects page
+- experience.html: Experience page
+- learning.html: Learning experience and skills page
+- contact.html: Contact page
+- assets/css/style.css: Shared responsive styling
+- assets/js/main.js: Mobile navigation, contact form email handoff, and reveal effects
 
-## Files
-- `index.html` — page structure
-- `style.css` — responsive styling
-- `script.js` — project cards, contact links and mobile navigation
+HOW TO RUN
+1. Extract the ZIP file.
+2. Open the extracted folder in VS Code.
+3. Open index.html in your browser, or use the VS Code Live Server extension.
+4. Navigation links open separate HTML pages.
 
-## Before publishing
-Open `script.js` and update:
-1. `email` with your real email address.
-2. `whatsappNumber` with your WhatsApp number in international format, without `+` or spaces.
-3. Each project's `liveUrl` with its real deployed URL.
-4. Each project's `codeUrl` with the exact GitHub repository URL.
+CONTACT DETAILS
+Email: ugoloevidence41@gmail.com
+Phone / WhatsApp: +2349124382983
+GitHub: https://github.com/UgoloEvidence
 
-Do not leave placeholder contact details on the public website. Only add project links that work and that you are comfortable sharing.
+PROJECT LINKS
+Math4Kids live: https://math4kids-opal.vercel.app/
+Math4Kids GitHub: https://github.com/UgoloEvidence/Math4kids
 
-## Run locally
-Open the folder in VS Code. Open `index.html` in a browser, or use the VS Code Live Server extension.
-
-## Publish to GitHub and Vercel
-1. Create a new GitHub repository named `ugolo-portfolio`.
-2. Put `index.html`, `style.css`, and `script.js` in the repository root.
-3. Commit and push the files to the `main` branch.
-4. Sign in to Vercel and choose **Add New → Project**.
-5. Import `ugolo-portfolio` from GitHub.
-6. For a plain HTML/CSS/JS project, choose **Other** if Vercel asks for a framework preset. Leave Build Command and Output Directory empty unless Vercel's current interface instructs otherwise.
-7. Deploy. Vercel will provide a public `vercel.app` URL.
-8. Test the site on your phone and click every contact and project link.
-
-Afterwards, each push to the connected GitHub production branch can trigger a new deployment.
+NOTES
+- Math4Kids is marked LIVE.
+- Talkora, BizFlow and Pips Master Academy are marked IN PROGRESS.
+- Exact years of experience have intentionally not been added because they have not yet been confirmed.
+- The contact form opens the visitor's default email app; it does not send messages through a backend.
+- Fonts are loaded from Google Fonts when internet access is available.
+- Add verified project links and dates later as projects are completed and experience details are confirmed.
