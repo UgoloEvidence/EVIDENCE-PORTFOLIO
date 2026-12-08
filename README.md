@@ -1,21 +1,19 @@
-# Ugolo Evidence Portfolio
+# Ugolo Evidence — Portfolio
 
-A responsive, single-page portfolio built with HTML, CSS and JavaScript.
+A multi-page responsive portfolio built with HTML, CSS and JavaScript.
+
+## Pages
+- Home — introduction and featured projects
+- Projects — project directory and live demo links
+- Experience — development journey
+- Learning — technologies and tools
+- Contact — WhatsApp, email and message form
+
+## Contact
+- Email: ugoloevidence41@gmail.com
+- WhatsApp: https://wa.me/2349124382983
 
 ## Run locally
-1. Extract the ZIP.
-2. Open the `ugolo-evidence-portfolio` folder in VS Code.
-3. Open `index.html` in your browser, or use the VS Code Live Server extension.
+Open index.html with a local development server (for example, VS Code Live Server).
 
-## Personalise before publishing
-- Add your portrait as `assets/profile.jpg` (the hero automatically shows a UE placeholder if the image is missing).
-- In `script.js`, replace the empty `projectLinks.pma` and `projectLinks.ventro` values with the real deployed URLs.
-- In `index.html`, replace `YOUR_EMAIL_HERE` with your email address and add your GitHub profile URL to the footer.
-- Update the project descriptions and statuses if they change.
-- The statistics intentionally use “Multiple” instead of an invented project total.
-
-## Included
-- Responsive layout for desktop, tablet and mobile
-- Sticky navigation and mobile menu
-- Hero, stats, featured projects, about, Techies Africa, skills, experience, learning, contact and large footer
-- Smooth scrolling and editable project link placeholders
+The contact form opens the visitor's email application with a pre-filled message; it does not silently send email.
