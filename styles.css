@@ -36,3 +36,6 @@
 .learning-platform .text-link{display:inline-block;margin-top:8px}
 @media(max-width:950px){.project-grid-featured{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid-all{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-platform-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.project-grid-featured,.project-grid-all,.learning-platform-grid{grid-template-columns:1fr}.project-photo,.project-grid-all .project-photo{height:205px}.learning-platform p{min-height:0}}
+
+/* Bootstrap skill mark */
+.skill-logo.bootstrap{background:#6f42c1;color:#fff;border-radius:6px;font-size:20px;font-weight:800}
