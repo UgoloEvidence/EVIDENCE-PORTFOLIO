@@ -39,3 +39,18 @@
 
 /* Bootstrap skill mark */
 .skill-logo.bootstrap{background:#6f42c1;color:#fff;border-radius:6px;font-size:20px;font-weight:800}
+
+
+/* Stronger About section and readable project descriptions */
+.about-section{grid-template-columns:.9fr 1.35fr;gap:38px;padding-top:95px;padding-bottom:45px}
+.about-copy h2{font-size:clamp(30px,4vw,43px);line-height:1.15}
+.about-copy p:not(.eyebrow){font-size:15px;line-height:1.9;color:#d0c6bd;max-width:720px}
+.about-section .about-image{min-height:310px}
+.about-section .laptop-scene{width:88%}
+.about-section .screen{height:165px}
+.about-section .image-caption{font-size:9px}
+.project-content p{font-size:13px;line-height:1.75;min-height:0;color:#c9bfb6}
+.project-title h3{font-size:15px;line-height:1.35}
+.pinned-project{border-color:#b96b25;box-shadow:0 0 0 1px #ff8a1c22,0 14px 35px #0007}
+@media(max-width:950px){.about-section{grid-template-columns:1fr 1.2fr}}
+@media(max-width:650px){.about-section{grid-template-columns:1fr;padding-top:60px}.about-section .about-image{min-height:235px}.about-copy p:not(.eyebrow){font-size:14px}}
