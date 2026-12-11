@@ -12,7 +12,7 @@ function showHomeReviewPrompt() {
 async function loadHomeReviews() {
   if (!homeReviewList || !hasHomeSupabase || !window.supabase) return showHomeReviewPrompt();
   const client = window.supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY);
-  const { data, error } = await client.from("customer_reviews").select("customer_name, rating, review_text, created_at").eq("status", "approved").order("created_at", { ascending: false });
+  const { data, error } = await client.from("customer_reviews").select("customer_name, rating, review_text, created_at").eq("status", "approved").order("rating", { ascending: false }).order("created_at", { ascending: false });
   if (error || !data || data.length === 0) return showHomeReviewPrompt();
   homeReviewList.replaceChildren();
   data.forEach((review, index) => {
