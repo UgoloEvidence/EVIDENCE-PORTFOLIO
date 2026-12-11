@@ -63,7 +63,7 @@ async function loadReviews() {
   }
   const { data, error } = await supabaseClient.from("customer_reviews")
     .select("id, customer_name, rating, review_text, created_at")
-    .eq("status", "approved").order("created_at", { ascending: false });
+    .eq("status", "approved").order("rating", { ascending: false }).order("created_at", { ascending: false });
   if (error) {
     showNotice("Reviews could not be loaded. Please try again later.", "error");
     renderReviews([]);
