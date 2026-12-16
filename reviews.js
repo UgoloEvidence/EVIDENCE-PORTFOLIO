@@ -88,13 +88,13 @@ form?.addEventListener("submit", async (event) => {
     status: "pending"
   });
   submit.disabled = false;
-  submit.textContent = "Submit for approval";
+  submit.textContent = "Submit Review";
   if (error) {
     showNotice("Your review could not be submitted. Please check your details and try again.", "error");
     return;
   }
   form.reset();
-  showNotice("Thank you. Your review has been submitted and is waiting for approval. It is not public yet.", "success");
+  showNotice("Thank you for sharing your feedback. Your response has been received.", "success");
 });
 document.getElementById("previous-review")?.addEventListener("click", () => stepCarousel(-1));
 document.getElementById("next-review")?.addEventListener("click", () => stepCarousel(1));
